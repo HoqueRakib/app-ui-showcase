@@ -9,12 +9,11 @@ Transparency Note: This repository is a UI showcase and build archive, not a ful
 Project Snapshot
 - Project Title: Pet Adoption, Care & Online Consultation System
 - Team Name: Team errorWizard
-- Institution: Department of CSE, Feni University (Batch 26th)
+- Institution: Department of CSE, Feni University (Batch 28th)
 - Supervisor: Mr. Shazzad Hossain Mazumder (Lecturer, Department of CSE, Feni University)
 - Project Year: 2023
 - Target Platform: Android (arm64-v8a, Flutter AOT build)
-- My Role: Designer (Md Rashedul Hoque Rakib)
-- Source Code Status: Pending confirmation/recovery from teammate
+- Source Code Status: Pending confirmation
 
 Tech Stack & Methods (From Project Documentation)
 - Mobile Framework: Flutter
